@@ -2,13 +2,6 @@
 
 An embedded automotive dashboard monitoring system developed using two **LPC2129 ARM7 microcontrollers** communicating over the **CAN bus**. The system collects vehicle-related inputs on Node A, transmits the information through CAN, and receives and displays the information on Node B through UART while controlling dashboard indicator LEDs.
 
-## Authors
-
-- M. Anjali
-- V. Srinija
-- M. UdayaKumar Reddy
-- Z. Samarth Sagar
-
 ## Project Overview
 
 The project is divided into two controller nodes:
@@ -191,6 +184,15 @@ Adjust the folder and file names to match the actual files added to this reposit
 - Extend the system to support additional vehicle control nodes.
 - Improve the dashboard display with an LCD or graphical display.
 
+  ## Authors
+
+- M. Anjali
+- V. Srinija
+- M. UdayaKumar Reddy
+- Z. Samarth Sagar
+
 ## Acknowledgement
 
 This project was developed as a hands-on embedded systems project using the LPC2129 ARM7 microcontroller, Embedded C, sensor interfacing, external interrupts, UART and CAN communication.
+
+
