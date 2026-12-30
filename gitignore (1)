@@ -1,0 +1,39 @@
+# Keil / ARM build output
+Objects/
+Listings/
+*.axf
+*.elf
+*.hex
+*.bin
+*.o
+*.obj
+*.d
+*.crf
+*.dep
+*.lnp
+*.map
+*.htm
+
+# Keil user-specific settings
+*.uvguix.*
+*.uvoptx
+
+# Debug and temporary files
+*.bak
+*.tmp
+*.log
+*.old
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE settings (optional)
+.vscode/
+.idea/
+
+# Build output directories
+build/
+Debug/
+Release/
